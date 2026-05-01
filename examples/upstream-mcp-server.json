@@ -1,0 +1,9 @@
+{
+  "command": "npx",
+  "args": ["-y", "@tailormade/billit-mcp"],
+  "env": {
+    "BILLIT_API_KEY": "<your-api-key>",
+    "BILLIT_PARTY_ID": "<optional-party-id>",
+    "BILLIT_CONTEXT_PARTY_ID": "<optional-context-party-id>"
+  }
+}
