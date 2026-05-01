@@ -44,5 +44,6 @@ Bank transaction reconciliation for a selected month.
 ## Safety defaults
 
 - Prefer read-only operations during development
-- Use sandbox data whenever possible
+- Production is acceptable for phase 1 if the Billit tool layer is restricted to read-only operations
 - Keep mutation steps separate from analysis and review
+- Only enable write actions behind explicit approval and a dedicated flow

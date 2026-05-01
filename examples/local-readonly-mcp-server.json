@@ -1,0 +1,7 @@
+{
+  "command": "node",
+  "args": [
+    "--env-file=/mnt/c/javadev/E/rhinovb/billit/.env",
+    "/mnt/c/javadev/E/rhinovb/billit/src/index.js"
+  ]
+}

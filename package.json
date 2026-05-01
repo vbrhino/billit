@@ -2,9 +2,22 @@
   "name": "billit-reconciliation",
   "version": "0.1.0",
   "private": true,
-  "description": "Bootstrap project for a review-first Billit bank reconciliation workflow.",
+  "description": "Read-only Billit MCP wrapper and workflow bootstrap for bank reconciliation.",
   "type": "module",
   "engines": {
     "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node --env-file=.env src/index.js",
+    "probe": "node --env-file=.env scripts/probe-readonly.js",
+    "smoke": "node --env-file=.env scripts/smoke-readonly.js",
+    "analyze": "node --env-file=.env scripts/analyze-backlog.js",
+    "analyze:ytd": "node --env-file=.env scripts/analyze-backlog.js",
+    "review:open": "node --env-file=.env scripts/review-open-statements.js",
+    "review:missing-invoices": "node --env-file=.env scripts/review-missing-invoices.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.5.0",
+    "zod": "^4.3.6"
   }
 }
